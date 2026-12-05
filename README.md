@@ -29,7 +29,7 @@ VIT Chennai | Published October 2026
 |-------------|------|
 | **Medium Article** | [The Evolution of RAG: From Simple Retrieval to Intelligent Generation](TODO) |
 | **SlideShare Deck** | [Slide Deck](TODO) |
-| **YouTube Presentation** | [15-min Video Walkthrough](TODO) |
+| **Video Presentation** | [Video Walkthrough](https://drive.google.com/file/d/1TG7yRbu9Fuouq5Y-fFzv5s1mXlMSqkn2/view?usp=sharing) |
 | **Article Draft (Markdown)** | [article.md](article.md) |
 | **Slide Deck (Markdown)** | [slides.md](slides.md) |
 
